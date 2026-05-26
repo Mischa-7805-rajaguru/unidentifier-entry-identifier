@@ -1,0 +1,31 @@
+2026-05-10 18:26:48,676  WARNING  No authorized faces registered — ALL detected faces will trigger alerts.
+2026-05-10 18:28:31,534  INFO  Capturing 30 samples for 'adithya'. Look at the camera. Press Q to cancel.
+2026-05-10 18:28:44,489  INFO  Model retrained: 30 samples, 1 person(s).
+2026-05-10 18:28:44,490  INFO  Registered 'adithya' with 30 samples.
+2026-05-10 18:28:58,914  INFO  Model trained on 30 face samples for 1 person(s).
+2026-05-10 18:31:18,975  INFO  Security monitor started. Press Q to quit.
+2026-05-10 18:31:31,194  INFO  Model trained on 30 face samples for 1 person(s).
+2026-05-10 18:32:13,004  INFO  Model trained on 30 face samples for 1 person(s).
+2026-05-10 18:34:20,452  INFO  Model trained on 30 face samples for 1 person(s).
+2026-05-10 18:35:02,881  INFO  Capturing 15 samples for 'adithya'. Look at the camera. Press Q to cancel.
+2026-05-10 18:35:08,790  INFO  Model retrained: 45 samples, 1 person(s).
+2026-05-10 18:35:08,791  INFO  Registered 'adithya' with 15 samples.
+2026-05-10 18:37:16,291  INFO  Loaded face model instantly (1 person(s), 45 samples).
+2026-05-10 18:39:29,997  INFO  Security monitor started. Press Q to quit.
+2026-05-10 18:40:08,980  INFO  AUTHORIZED: adithya  (37.1%)
+2026-05-10 18:40:17,142  INFO  AUTHORIZED: adithya  (48.5%)
+2026-05-10 18:40:51,095  WARNING  ALERT: Unauthorized access — UNAUTHORIZED
+2026-05-10 18:40:51,151  WARNING  UNAUTHORIZED: UNAUTHORIZED  (3.6%)  [security_system\snapshots\unauthorized_20260510_184051_095246.png]
+2026-05-10 18:41:32,748  WARNING  ALERT: Unauthorized access — UNAUTHORIZED
+2026-05-10 18:41:32,807  WARNING  UNAUTHORIZED: UNAUTHORIZED  (2.8%)  [security_system\snapshots\unauthorized_20260510_184132_748023.png]
+2026-05-10 18:41:41,011  INFO  AUTHORIZED: adithya  (25.2%)
+2026-05-10 18:41:41,510  WARNING  ALERT: Unauthorized access — UNAUTHORIZED
+2026-05-10 18:41:41,548  WARNING  UNAUTHORIZED: UNAUTHORIZED  (19.6%)  [security_system\snapshots\unauthorized_20260510_184141_511184.png]
+2026-05-10 18:42:11,762  WARNING  ALERT: Unauthorized access — UNAUTHORIZED
+2026-05-10 18:42:11,808  WARNING  UNAUTHORIZED: UNAUTHORIZED  (11.2%)  [security_system\snapshots\unauthorized_20260510_184211_763640.png]
+2026-05-10 18:42:25,103  WARNING  ALERT: Unauthorized access — UNAUTHORIZED
+2026-05-10 18:42:25,163  WARNING  UNAUTHORIZED: UNAUTHORIZED  (7.4%)  [security_system\snapshots\unauthorized_20260510_184225_119537.png]
+2026-05-10 18:42:29,069  INFO  AUTHORIZED: adithya  (20.4%)
+2026-05-10 18:42:33,136  WARNING  ALERT: Unauthorized access — UNAUTHORIZED
+2026-05-10 18:42:33,186  WARNING  UNAUTHORIZED: UNAUTHORIZED  (15.2%)  [security_system\snapshots\unauthorized_20260510_184233_136139.png]
+2026-05-10 18:43:45,068  INFO  Monitor stopped. {'total_events': 10, 'authorized_entries': 4, 'unauthorized_alerts': 6}

@@ -1,0 +1,72 @@
+[
+  {
+    "timestamp": "2026-05-10T18:40:08.980045",
+    "name": "adithya",
+    "status": "authorized",
+    "confidence": 37.1,
+    "snapshot": ""
+  },
+  {
+    "timestamp": "2026-05-10T18:40:17.141127",
+    "name": "adithya",
+    "status": "authorized",
+    "confidence": 48.5,
+    "snapshot": ""
+  },
+  {
+    "timestamp": "2026-05-10T18:40:51.151140",
+    "name": "UNAUTHORIZED",
+    "status": "unauthorized",
+    "confidence": 3.6,
+    "snapshot": "security_system\\snapshots\\unauthorized_20260510_184051_095246.png"
+  },
+  {
+    "timestamp": "2026-05-10T18:41:32.806769",
+    "name": "UNAUTHORIZED",
+    "status": "unauthorized",
+    "confidence": 2.8,
+    "snapshot": "security_system\\snapshots\\unauthorized_20260510_184132_748023.png"
+  },
+  {
+    "timestamp": "2026-05-10T18:41:41.010316",
+    "name": "adithya",
+    "status": "authorized",
+    "confidence": 25.2,
+    "snapshot": ""
+  },
+  {
+    "timestamp": "2026-05-10T18:41:41.548400",
+    "name": "UNAUTHORIZED",
+    "status": "unauthorized",
+    "confidence": 19.6,
+    "snapshot": "security_system\\snapshots\\unauthorized_20260510_184141_511184.png"
+  },
+  {
+    "timestamp": "2026-05-10T18:42:11.807338",
+    "name": "UNAUTHORIZED",
+    "status": "unauthorized",
+    "confidence": 11.2,
+    "snapshot": "security_system\\snapshots\\unauthorized_20260510_184211_763640.png"
+  },
+  {
+    "timestamp": "2026-05-10T18:42:25.163677",
+    "name": "UNAUTHORIZED",
+    "status": "unauthorized",
+    "confidence": 7.4,
+    "snapshot": "security_system\\snapshots\\unauthorized_20260510_184225_119537.png"
+  },
+  {
+    "timestamp": "2026-05-10T18:42:29.069759",
+    "name": "adithya",
+    "status": "authorized",
+    "confidence": 20.4,
+    "snapshot": ""
+  },
+  {
+    "timestamp": "2026-05-10T18:42:33.186366",
+    "name": "UNAUTHORIZED",
+    "status": "unauthorized",
+    "confidence": 15.2,
+    "snapshot": "security_system\\snapshots\\unauthorized_20260510_184233_136139.png"
+  }
+]
